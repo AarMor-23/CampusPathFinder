@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "map": "cpp",
+        "set": "cpp",
+        "vector": "cpp",
+        "iostream": "cpp",
+        "iosfwd": "cpp",
+        "ostream": "cpp"
+    },
+    "C_Cpp.errorSquiggles": "disabled"
+}
